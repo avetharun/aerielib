@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="VResourceReference" load_steps=4 format=3 uid="uid://cogq8cprx75ci"]
+
+[ext_resource type="Script" uid="uid://c8wmv77w0wwnh" path="res://VResource_Test.cs" id="1_1ivwu"]
+[ext_resource type="Script" uid="uid://yl5x501ktjnh" path="res://addons/faelib/vres/VResourceReference.cs" id="1_g5ko2"]
+
+[sub_resource type="Resource" id="Resource_uauhc"]
+script = ExtResource("1_1ivwu")
+metadata/_custom_type_script = "uid://c8wmv77w0wwnh"
+
+[resource]
+script = ExtResource("1_g5ko2")
+resource = SubResource("Resource_uauhc")
+metadata/_custom_type_script = "uid://yl5x501ktjnh"

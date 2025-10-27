@@ -1,0 +1,14 @@
+[remap]
+
+importer="VResourceEditorImporter"
+type="VResource"
+uid="uid://bo0w8qn5okxe1"
+valid=false
+
+[deps]
+
+source_file="res://test.vres"
+
+[params]
+
+Class="VResource"
